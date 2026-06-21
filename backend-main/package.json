@@ -1,0 +1,21 @@
+{
+  "name": "patient-monitoring-main-service",
+  "version": "1.0.0",
+  "description": "Patient Monitoring (IoT / Vital Signs) - Main backend. Registers vital sign measurements, analyzes them against normal ranges, exposes measurement history, and integrates with the Patients Service, Medical Records Service and Appointments Service.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}

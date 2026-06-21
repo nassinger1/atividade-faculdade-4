@@ -1,0 +1,148 @@
+/**
+ * Mocked patient records.
+ *
+ * This stands in for Group G1's real Patients Service. The Main Patient
+ * Monitoring backend consumes this data over HTTP to validate a patient
+ * before a vital sign measurement is stored against them.
+ *
+ * Field notes:
+ * - id: stable identifier shared with the rest of the system (used as the
+ *   foreign key in the Main backend's vital_signs table).
+ * - active: an inactive patient (e.g. discharged) should fail validation
+ *   when someone tries to register new vital signs for them.
+ */
+
+const patients = [
+  {
+    id: "P001",
+    name: "Maria Oliveira Santos",
+    documentId: "123.456.789-00",
+    birthDate: "1980-05-12",
+    gender: "female",
+    bloodType: "O+",
+    phone: "+55 49 99100-1111",
+    email: "maria.santos@example.com",
+    active: true,
+    primaryCondition: "Hypertension",
+    allergies: ["Dipyrone"],
+  },
+  {
+    id: "P002",
+    name: "Joao Pedro Almeida",
+    documentId: "234.567.890-11",
+    birthDate: "1995-11-02",
+    gender: "male",
+    bloodType: "A+",
+    phone: "+55 49 99100-2222",
+    email: "joao.almeida@example.com",
+    active: true,
+    primaryCondition: "None",
+    allergies: [],
+  },
+  {
+    id: "P003",
+    name: "Ana Carolina Ferreira",
+    documentId: "345.678.901-22",
+    birthDate: "1972-02-27",
+    gender: "female",
+    bloodType: "B-",
+    phone: "+55 49 99100-3333",
+    email: "ana.ferreira@example.com",
+    active: true,
+    primaryCondition: "Type 2 Diabetes",
+    allergies: ["Penicillin", "Latex"],
+  },
+  {
+    id: "P004",
+    name: "Carlos Eduardo Souza",
+    documentId: "456.789.012-33",
+    birthDate: "1958-09-19",
+    gender: "male",
+    bloodType: "AB+",
+    phone: "+55 49 99100-4444",
+    email: "carlos.souza@example.com",
+    active: true,
+    primaryCondition: "Coronary artery disease",
+    allergies: [],
+  },
+  {
+    id: "P005",
+    name: "Beatriz Lima Costa",
+    documentId: "567.890.123-44",
+    birthDate: "2001-07-30",
+    gender: "female",
+    bloodType: "O-",
+    phone: "+55 49 99100-5555",
+    email: "beatriz.costa@example.com",
+    active: true,
+    primaryCondition: "Asthma",
+    allergies: ["Pollen"],
+  },
+  {
+    id: "P006",
+    name: "Rafael Henrique Martins",
+    documentId: "678.901.234-55",
+    birthDate: "1989-12-14",
+    gender: "male",
+    bloodType: "A-",
+    phone: "+55 49 99100-6666",
+    email: "rafael.martins@example.com",
+    active: true,
+    primaryCondition: "None",
+    allergies: [],
+  },
+  {
+    id: "P007",
+    name: "Fernanda Rodrigues Pinto",
+    documentId: "789.012.345-66",
+    birthDate: "1965-03-08",
+    gender: "female",
+    bloodType: "B+",
+    phone: "+55 49 99100-7777",
+    email: "fernanda.pinto@example.com",
+    active: true,
+    primaryCondition: "Chronic kidney disease",
+    allergies: ["Sulfa drugs"],
+  },
+  {
+    id: "P008",
+    name: "Lucas Gabriel Cardoso",
+    documentId: "890.123.456-77",
+    birthDate: "1948-06-21",
+    gender: "male",
+    bloodType: "O+",
+    phone: "+55 49 99100-8888",
+    email: "lucas.cardoso@example.com",
+    active: false,
+    primaryCondition: "Discharged - post-surgical recovery",
+    allergies: [],
+  },
+  {
+    id: "P009",
+    name: "Patricia Gomes Ribeiro",
+    documentId: "901.234.567-88",
+    birthDate: "1992-10-05",
+    gender: "female",
+    bloodType: "AB-",
+    phone: "+55 49 99100-9999",
+    email: "patricia.ribeiro@example.com",
+    active: true,
+    primaryCondition: "Anxiety disorder",
+    allergies: [],
+  },
+  {
+    id: "P010",
+    name: "Eduardo Vieira Barbosa",
+    documentId: "012.345.678-99",
+    birthDate: "1975-01-17",
+    gender: "male",
+    bloodType: "A+",
+    phone: "+55 49 99100-0000",
+    email: "eduardo.barbosa@example.com",
+    active: false,
+    primaryCondition: "Discharged",
+    allergies: ["Aspirin"],
+  },
+];
+
+module.exports = patients;

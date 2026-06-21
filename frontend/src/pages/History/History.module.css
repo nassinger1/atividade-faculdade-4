@@ -1,0 +1,126 @@
+.filters {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.select {
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  border-radius: var(--radius-md);
+  padding: 9px var(--space-3);
+  font-size: 13px;
+  min-width: 200px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.toggle input {
+  accent-color: var(--color-accent);
+  width: 15px;
+  height: 15px;
+}
+
+.count {
+  font-size: 13px;
+  color: var(--color-text-tertiary);
+  margin-left: auto;
+}
+
+.table {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.tableHead,
+.tableRow {
+  display: grid;
+  grid-template-columns: 1.4fr 1.2fr 1fr 1fr 1.3fr 1fr 32px;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3) var(--space-5);
+}
+
+.tableHead {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-tertiary);
+  padding-top: var(--space-4);
+  padding-bottom: var(--space-3);
+}
+
+.tableRow {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  transition: background-color 0.15s var(--ease-standard);
+}
+
+.tableRow:hover {
+  background: var(--color-surface-hover);
+}
+
+.criticalRow {
+  background: var(--color-critical-soft);
+}
+
+.criticalRow:hover {
+  background: rgba(248, 113, 113, 0.2);
+}
+
+.patientCell {
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.dateCell {
+  color: var(--color-text-tertiary);
+  font-size: 12px;
+}
+
+.deleteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-tertiary);
+  transition: background-color 0.15s var(--ease-standard), color 0.15s var(--ease-standard);
+}
+
+.deleteButton:hover {
+  background: var(--color-critical-soft);
+  color: var(--color-critical);
+}
+
+.loadMoreWrap {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-5);
+}
+
+@media (max-width: 900px) {
+  .tableHead {
+    display: none;
+  }
+  .tableRow {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+    padding: var(--space-4) var(--space-5);
+  }
+  .deleteButton {
+    justify-self: end;
+  }
+}

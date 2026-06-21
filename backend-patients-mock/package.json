@@ -1,0 +1,19 @@
+{
+  "name": "patients-mock-service",
+  "version": "1.0.0",
+  "description": "Mock Patients Service (Group G1) - returns mocked patient data for the Patient Monitoring system to consume and validate against.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
